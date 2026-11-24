@@ -12,5 +12,9 @@
     "cors": "^2.8.5",
     "express": "^5.1.0",
     "http-proxy-middleware": "^4.2.1"
+  },
+  "overrides": {
+    "body-parser": "^2.4.0",
+    "qs": "^6.16.1"
   }
 }
